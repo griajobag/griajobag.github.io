@@ -1,825 +1,333 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Putu Guna — Flutter &amp; Android Developer</title>
+  <meta name="description" content="Putu Guna is a Flutter and Android developer based in Bali, Indonesia, building mobile apps with Flutter, Kotlin and Java.">
+  <meta name="keywords" content="Flutter Developer, Android Developer, Kotlin, Java, Bali, Indonesia, Putu Guna">
+  <meta property="og:title" content="Putu Guna — Flutter & Android Developer">
+  <meta property="og:description" content="Mobile apps built with Flutter, Kotlin and Java. Based in Bali, Indonesia.">
+  <meta property="og:image" content="assets/img/profile-img.jpg">
 
-  <title>Flutter Developer | Android Developer - Putu Guna</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
-
-  <!-- Favicons -->
   <link href="assets/img/favicon.png" rel="icon">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Trirong" rel="stylesheet">
-  <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Template Main CSS File -->
-  <link href="assets/css/style.css" rel="stylesheet">
-
-
-  <!-- =======================================================
-  * Template Name: iPortfolio - v3.8.1
-  * Template URL: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <link href="assets/css/modern.css" rel="stylesheet">
 </head>
 
 <body>
 
-  <!-- ======= Mobile nav toggle button ======= -->
-  <i class="bi bi-list mobile-nav-toggle d-xl-none"></i>
-
-  <!-- ======= Header ======= -->
-  <header id="header">
-    <div class="d-flex flex-column">
-      <div class="profile">
-        <img src="assets/img/profile-img.jpg" alt="" class="img-fluid rounded-circle">
-        <h1 class="text-light"><a href="index.html">Putu Guna</a></h1>
-        <div class="social-links mt-3 text-center">
-          <a href="https://twitter.com/putuguna" class="twitter"><i class="bx bxl-twitter"></i></a>
-          <a href="https://id-id.facebook.com/joliartaguna" class="facebook"><i class="bx bxl-facebook"></i></a>
-          <a href="https://www.instagram.com/putu_guna/" class="instagram"><i class="bx bxl-instagram"></i></a>
-          <a href="https://github.com/griajobag" class="github"><i class="bx bxl-github"></i></a>
-          <a href="https://www.linkedin.com/in/putujoliartaguna/" class="linkedin"><i class="bx bxl-linkedin"></i></a>
-        </div>
-      </div>
-
-      <nav id="navbar" class="nav-menu navbar">
-        <ul>
-          <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Home</span></a></li>
-          <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>About</span></a></li>
-          <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Resume</span></a></li>
-          <li><a href="#portfolio" class="nav-link scrollto"><i class="bx bx-book-content"></i> <span>Portfolio</span></a></li>
-          <li><a href="#services" class="nav-link scrollto"><i class="bx bx-server"></i> <span>Services</span></a></li>
-          <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Contact</span></a></li>
-        </ul>
-      </nav><!-- .nav-menu -->
+  <!-- ======= Navigation ======= -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">Putu Guna<span>.</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="mailto:baras.sarudu@gmail.com" class="btn btn-sm">Let's talk</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu"><i class="bx bx-menu"></i></button>
     </div>
-  </header><!-- End Header -->
+  </header>
 
-  <!-- ======= Hero Section ======= -->
-  <section id="hero" class="d-flex flex-column justify-content-center align-items-center">
-    <div class="hero-container" data-aos="fade-in">
-      <h1>Hi!</h1>
-      <p>I'm <span class="typed" data-typed-items="a Flutter Developer, an Android Developer"></span></p>
-    </div>
-  </section><!-- End Hero -->
+  <main>
 
-  <main id="main">
-
-    <!-- ======= About Section ======= -->
-    <section id="about" class="about">
+    <!-- ======= Hero ======= -->
+    <section class="hero" id="top">
       <div class="container">
-
-        <div class="section-title">
-          <h2>About</h2>
-        </div>
-
-        <div class="row">
-          <div class="col-lg-4" data-aos="fade-right">
-            <img src="assets/img/profile-img.jpg" class="img-fluid imgradius" alt="">
-          </div>
-          <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
-            <!-- <h3>Flutter &amp; Android Developer.</h3>
-            <p class="fst-italic">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
-              magna aliqua.
-            </p> -->
-            <div class="row">
-              <div class="col-lg-6">
-                <ul>
-                  <!-- <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>1 May 1995</span></li> -->
-                  <li><i class="bi bi-chevron-right"></i> <strong>Github:</strong> <span>https://github.com/griajobag</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>WhatsApp:</strong> <span>Please ask via email</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Badung, Bali, Indonesia</span></li>
-                  <!-- <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <span>30</span></li> -->
-                  <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <span>30</span></li>
-                </ul>
-              </div>
-              <div class="col-lg-6">
-                <ul>
-                  
-                  <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>Bachelor</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>baras.sarudu@gmail.com</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Freelance:</strong> <span>Available</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Hire:</strong> <span>No</span></li>
-                </ul>
-              </div>
+        <div class="hero-grid">
+          <div class="reveal">
+            <span class="eyebrow">Flutter &amp; Android Developer · Bali</span>
+            <h1>Building mobile apps that feel <em>effortless.</em></h1>
+            <p class="lead">Hi, I'm Putu Guna. I design and build Android and iOS apps with Flutter, Kotlin and Java — from hospital reservation systems to small-business tools.</p>
+            <div class="hero-actions">
+              <a href="#work" class="btn">View my work <i class="bx bx-right-arrow-alt"></i></a>
+              <a href="#contact" class="btn btn-ghost">Get in touch</a>
             </div>
-           <p>I am Flutter and Android Developer with 6 years experiences in mobile development. The technologies that I use are Flutter, Kotlin and Java for Android.</p>
-            <p>
-              Currently I work as a Flutter Developer. But actually beside Flutter, I had some experienced worked with 2 android technologies look like Java for Android and Kotlin.
-            </p>
-            <p>
-              Flutter, Kotlin and Java for Android are my profesional skills that i use to find a Job or Project in corporate level. But currently Flutter is my primary skill, I'm very confidence with Flutter.
-            </p>
+            <div class="socials">
+              <a href="https://github.com/griajobag" target="_blank" rel="noopener" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+              <a href="https://www.linkedin.com/in/putujoliartaguna/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+              <a href="https://twitter.com/putuguna" target="_blank" rel="noopener" aria-label="Twitter"><i class="bx bxl-twitter"></i></a>
+              <a href="https://www.instagram.com/putu_guna/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bx bxl-instagram"></i></a>
+              <a href="https://id-id.facebook.com/joliartaguna" target="_blank" rel="noopener" aria-label="Facebook"><i class="bx bxl-facebook"></i></a>
+            </div>
+          </div>
+
+          <div class="portrait reveal">
+            <div class="portrait-frame">
+              <img src="assets/img/profile-img.jpg" alt="Portrait of Putu Guna">
+            </div>
+            <div class="portrait-badge">
+              <span class="pulse"></span>
+              <div>Open for freelance<small>Remote · Bali, Indonesia</small></div>
+            </div>
           </div>
         </div>
 
+        <div class="hero-stats reveal">
+          <div><strong>2016</strong><span>Shipping Android apps since</span></div>
+          <div><strong>11+</strong><span>Projects in healthcare, retail &amp; more</span></div>
+          <div><strong>3</strong><span>Stacks: Flutter, Kotlin, Java</span></div>
+        </div>
       </div>
-    </section><!-- End About Section -->
+    </section>
 
-    <!-- ======= Facts Section ======= -->
-    <!-- <section id="facts" class="facts">
+    <!-- ======= About ======= -->
+    <section class="about" id="about">
       <div class="container">
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <div class="section-head" style="margin-bottom:32px">
+              <span class="eyebrow">About</span>
+              <h2>Mobile developer with a focus on Flutter.</h2>
+            </div>
+            <p>I'm a Flutter and Android developer with 6 years of experience in mobile development, working with Flutter, Kotlin and Java for Android.</p>
+            <p>I currently work as a Flutter Developer. Before Flutter became my main tool, I built production Android apps with both Java and Kotlin — so I understand the native side as well as the cross-platform one.</p>
+            <p>Flutter, Kotlin and Java are the professional skills I bring to corporate and freelance projects, with Flutter as my primary and strongest stack.</p>
+          </div>
 
-        <div class="section-title">
-          <h2>Facts</h2>
-          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
+          <ul class="facts reveal">
+            <li><span>Location</span><span>Badung, Bali, Indonesia</span></li>
+            <li><span>Email</span><span><a href="mailto:baras.sarudu@gmail.com">baras.sarudu@gmail.com</a></span></li>
+            <li><span>GitHub</span><span><a href="https://github.com/griajobag" target="_blank" rel="noopener">github.com/griajobag</a></span></li>
+            <li><span>WhatsApp</span><span>Please ask via email</span></li>
+            <li><span>Degree</span><span>Bachelor, Informatics Engineering</span></li>
+            <li><span>Age</span><span>30</span></li>
+            <li><span>Freelance</span><span>Available</span></li>
+            <li><span>Full-time hire</span><span>Not available</span></li>
+          </ul>
         </div>
 
-        <div class="row no-gutters">
-
-          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up">
-            <div class="count-box">
-              <i class="bi bi-emoji-smile"></i>
-              <span data-purecounter-start="0" data-purecounter-end="232" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Happy Clients</strong> consequuntur quae</p>
-            </div>
+        <div class="skills reveal">
+          <h3>Skills</h3>
+          <div class="skill-grid">
+            <div class="skill"><div class="skill-top">Flutter <small>Expert</small></div><div class="meter"><i data-value="90"></i></div></div>
+            <div class="skill"><div class="skill-top">Kotlin Android <small>Advanced</small></div><div class="meter"><i data-value="80"></i></div></div>
+            <div class="skill"><div class="skill-top">Java Android <small>Advanced</small></div><div class="meter"><i data-value="80"></i></div></div>
+            <div class="skill"><div class="skill-top">Firebase <small>Advanced</small></div><div class="meter"><i data-value="80"></i></div></div>
+            <div class="skill"><div class="skill-top">MySQL <small>Proficient</small></div><div class="meter"><i data-value="70"></i></div></div>
+            <div class="skill"><div class="skill-top">REST API · Laravel <small>Intermediate</small></div><div class="meter"><i data-value="60"></i></div></div>
           </div>
-
-          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up" data-aos-delay="100">
-            <div class="count-box">
-              <i class="bi bi-journal-richtext"></i>
-              <span data-purecounter-start="0" data-purecounter-end="521" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Projects</strong> adipisci atque cum quia aut</p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up" data-aos-delay="200">
-            <div class="count-box">
-              <i class="bi bi-headset"></i>
-              <span data-purecounter-start="0" data-purecounter-end="1453" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Hours Of Support</strong> aut commodi quaerat</p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up" data-aos-delay="300">
-            <div class="count-box">
-              <i class="bi bi-people"></i>
-              <span data-purecounter-start="0" data-purecounter-end="32" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Hard Workers</strong> rerum asperiores dolor</p>
-            </div>
-          </div>
-
         </div>
-
-      </div> -->
-    </section><!-- End Facts Section -->
-
-    <!-- ======= Skills Section ======= -->
-    <section id="skills" class="skills section-bg">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Skills</h2>
-          <p>I have some skills that I use to create application, whether it's in my current office's project, or as a freelancer.</p>
-        </div>
-
-        <div class="row skills-content">
-
-          <div class="col-lg-6" data-aos="fade-up">
-
-            <div class="progress">
-              <span class="skill">Flutter <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar bargreendark" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">Kotlin Android <i class="val">80%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar bargreen" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">Java Android <i class="val">80%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar bargreen" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-          </div>
-
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-
-            <div class="progress">
-              <span class="skill">Rest API Laravel <i class="val">60%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar baryellow" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">Firebase <i class="val">80%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar bargreen" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">MySQL <i class="val">70%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar barorange" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-          </div>
-
-        </div>
-
       </div>
-    </section><!-- End Skills Section -->
+    </section>
 
-    <!-- ======= Resume Section ======= -->
-    <section id="resume" class="resume">
+    <!-- ======= Experience ======= -->
+    <section id="experience">
       <div class="container">
-
-        <div class="section-title">
-          <h2>Resume</h2>
-          <!-- <p>Here are several projects or experiences that i have worked. Some of those projects came from my office and the other from my freelance projects.  Mostly all those projects in Android field.</p> -->
+        <div class="section-head reveal">
+          <span class="eyebrow">Experience</span>
+          <h2>Building for mobile since 2016.</h2>
         </div>
 
-        <div class="row">
-          <div class="col-lg-6" data-aos="fade-up">
-            <h3 class="resume-title">Current Position</h3>
-            <div class="resume-item pb-0">
-              <h4>Flutter Developer - PT. Mitrais</h4>
-              <p>Currently I work as a Flutter Developer and assigned to financing company based in Jakarta ( but I work remotely from Bali).</p>
-              <p>Tools that i use for work are :</p>
+        <div class="exp-grid">
+          <div class="timeline reveal">
+            <div class="job current">
+              <div class="job-period">2022 — Present</div>
+              <h3>Flutter Developer</h3>
+              <div class="where">PT. Mitrais · Bali</div>
+              <p>Assigned to a financing company based in Jakarta, working remotely from Bali.</p>
               <ul>
-                <li>Azure Dev Ops</li>
-                <li>Iteration ended every 2 weeks (workdays), Iteration demo, Iteration Retrospective</li>
+                <li>Developing a mobile application with Flutter for Android and iOS</li>
+                <li>Custom API integration and Firebase</li>
+                <li>Azure DevOps, two-week iterations with demos and retrospectives</li>
+              </ul>
+            </div>
+
+            <div class="job current">
+              <div class="job-period">Ongoing</div>
+              <h3>Android &amp; Flutter Freelancer</h3>
+              <div class="where">Self-employed · Bali</div>
+              <ul>
+                <li>Android and iOS apps with Flutter, Java or Kotlin</li>
+                <li>Simple REST APIs with Laravel</li>
                 <li>Firebase</li>
               </ul>
             </div>
 
-            <h3 class="resume-title">Education</h3>
-            <div class="resume-item">
-              <h4>Informatics Engineering</h4>
-              <h5>2010 - 2016</h5>
-              <p><em>National Institute of Technology located in Bandung</em></p>
-              <p>In my last project, I created a tools to summarized an Indonesian news became more concise. The title of my last project named APLIKASI PERINGKAS DOKUMEN BERITA BAHASA INDONESIA. My supervisor on that project were <a href="https://www.linkedin.com/in/jasman-pardede-ab867719/">Pak Jasman Pardede</a>  and <a href="https://www.linkedin.com/in/dewi-rosmala-43171528/">Bu Dewi Rosmala</a>.
-                <br><br>Here is the public jurnal of my last project : <a href="http://eprints.itenas.ac.id/82/">LINK of the JURNAL</a>
-                <br><br>
-                That application was built using Java for Desktop.
-              </p>
-            </div>
-            <!-- <div class="resume-item">
-              <h4>Bachelor of Fine Arts &amp; Graphic Design</h4>
-              <h5>2010 - 2014</h5>
-              <p><em>Rochester Institute of Technology, Rochester, NY</em></p>
-              <p>Quia nobis sequi est occaecati aut. Repudiandae et iusto quae reiciendis et quis Eius vel ratione eius unde vitae rerum voluptates asperiores voluptatem Earum molestiae consequatur neque etlon sader mart dila</p>
-            </div> -->
-          </div>
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">Professional Experience</h3>
-            <div class="resume-item-active">
-              <h4>Flutter Developer</h4>
-              <h5>2022 - Now</h5>
-              <p><em>PT. Mitrais, Bali</em></p>
+            <div class="job">
+              <div class="job-period">2017 — 2022</div>
+              <h3>Android &amp; Flutter Developer</h3>
+              <div class="where">PT. Sanata System · Bali</div>
               <ul>
-                <li>Developing an mobile application using Flutter both in Android and iOS .</li>
-                <li>Custome API</li>
-                <li>Firebase</li>
+                <li><strong>2017–2018</strong> — Built apps with Java for Android</li>
+                <li><strong>2018–2020</strong> — Built apps with Kotlin for Android</li>
+                <li><strong>2020–2022</strong> — Built apps with Flutter (Bloc, GetX, Dio, Firebase)</li>
               </ul>
             </div>
-            <div class="resume-item-av">
-              <h4>Android and Flutter Freelancer</h4>
-              <h5>Until now</h5>
-              <p><em>Self Employee, Bali</em></p>
-              <ul>
-                <li>Developed an Android application using Flutter (iOS), Java for Android or Kotlin .</li>
-                <li>Laravel for simple Rest API</li>
-                <li>Firebase</li>
-              </ul>
-            </div>
-            <div class="resume-item-stop">
-              <h4>Android and Flutter Developer</h4>
-              <h5>2017 - 2022</h5>
-              <p><em>PT. Sanata System, Bali</em></p>
-              <ul>
-                <li><b>2017 - 2018</b>, Developed application using Java for Android</li>
-                <li><b>2018 - 2020</b>, Developed application using Kotlin for Android</li>
-                <li><b>2020 - 2022</b>, Developed application using Flutter</li>
-                <li>In flutter i usually use Flutter Bloc, GetX, Dio, Firebase</li>
-              </ul>
-            </div>
-            <div class="resume-item-stop">
-              <h4>Android Developer</h4>
-              <h5>2016 - 2017</h5>
-              <p><em>PT. Walden Global Services, Bandung</em></p>
-              <ul>
-                <li>Developed or add new features of exising android application.</li>
-                <li>Maintenanced android applications</li>
-                <li>Retrofit, Consume API, Java for Android</li>
-              </ul>
-            </div>
-           
-           
-           
-          </div>
-        </div>
 
+            <div class="job">
+              <div class="job-period">2016 — 2017</div>
+              <h3>Android Developer</h3>
+              <div class="where">PT. Walden Global Services · Bandung</div>
+              <ul>
+                <li>Developed new features for existing Android applications</li>
+                <li>Maintained Android applications</li>
+                <li>Retrofit, API integration, Java for Android</li>
+              </ul>
+            </div>
+          </div>
+
+          <aside class="edu-card reveal">
+            <div class="icon"><i class="bx bxs-graduation"></i></div>
+            <div class="job-period">2010 — 2016</div>
+            <h3>Informatics Engineering</h3>
+            <div class="where">Institut Teknologi Nasional, Bandung</div>
+            <p>For my final project I built a Java desktop tool that summarises Indonesian news articles into concise versions: <span class="thesis">Aplikasi Peringkas Dokumen Berita Bahasa Indonesia</span>.</p>
+            <p>Supervised by <a class="link" href="https://www.linkedin.com/in/jasman-pardede-ab867719/" target="_blank" rel="noopener">Pak Jasman Pardede</a> and <a class="link" href="https://www.linkedin.com/in/dewi-rosmala-43171528/" target="_blank" rel="noopener">Bu Dewi Rosmala</a>.</p>
+            <p style="margin:0"><a class="link" href="http://eprints.itenas.ac.id/82/" target="_blank" rel="noopener">Read the published journal →</a></p>
+          </aside>
+        </div>
       </div>
-    </section><!-- End Resume Section -->
+    </section>
 
-    <!-- ======= Portfolio Section ======= -->
-    <section id="portfolio" class="portfolio section-bg">
+    <!-- ======= Work ======= -->
+    <section class="work" id="work">
       <div class="container">
-
-        <div class="section-title">
-          <h2>Portfolio</h2>
-          <p>The following screeshots are several projects that i have taken and also that i able to share to people. So if you want to know the specific thing about the project that i have taken, please contact me.</p>
+        <div class="work-head reveal">
+          <div class="section-head">
+            <span class="eyebrow">Selected work</span>
+            <h2>Projects I can share.</h2>
+            <p>A selection from office and freelance work. Want to know more about a specific project? Feel free to reach out.</p>
+          </div>
+          <div class="filters" role="tablist">
+            <button class="active" data-filter="all">All</button>
+            <button data-filter="android">Android</button>
+            <button data-filter="ios">iOS</button>
+            <button data-filter="web">Web</button>
+          </div>
         </div>
+        <div class="project-grid" id="projectGrid"></div>
+      </div>
+    </section>
 
-        <div class="row" data-aos="fade-up">
-          <div class="col-lg-12 d-flex justify-content-center">
-            <ul id="portfolio-flters">
-              <li data-filter="*" class="filter-active">All</li>
-              <li data-filter=".filter-android">Android</li>
-              <li data-filter=".filter-ios">iOS</li>
-              <li data-filter=".filter-web">Web</li>
+    <!-- ======= Process ======= -->
+    <section class="process" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">How I work</span>
+          <h2>From idea to the app store.</h2>
+          <p>A clear, collaborative process for every freelance project.</p>
+        </div>
+        <div class="steps reveal">
+          <div class="step"><span class="step-num">01</span><h3>Discussion</h3><p>We talk through the app you want to build and break it down into major features and sub-features.</p></div>
+          <div class="step"><span class="step-num">02</span><h3>Timeline</h3><p>With the major features defined, we agree on how long development will take.</p></div>
+          <div class="step"><span class="step-num">03</span><h3>Pricing</h3><p>I quote the project and we agree on how it continues after the first phase is complete.</p></div>
+          <div class="step"><span class="step-num">04</span><h3>Development</h3><p>I build the app according to the features and agreements we discussed.</p></div>
+          <div class="step"><span class="step-num">05</span><h3>Testing</h3><p>Every completed feature is tested together with you to make sure it works as intended.</p></div>
+          <div class="step"><span class="step-num">06</span><h3>Publishing</h3><p>Once everything is done, the app is published to the store.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Testimonials ======= -->
+    <section id="testimonials">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Testimonials</span>
+          <h2>Words from collaborators.</h2>
+          <p>Comments from fellow developers who have worked with me on projects.</p>
+        </div>
+        <div class="quotes">
+          <figure class="quote reveal">
+            <div class="quote-mark">“</div>
+            <blockquote>Good understanding about what the requirements of the application that will be developed. Never underestimate any features even there's small feature that will be developed.</blockquote>
+            <figcaption>
+              <img src="assets/img/testimonials/testimonials-1.jpg" alt="Bayu S.">
+              <div><strong><a href="https://debayus.mahas.my.id/" target="_blank" rel="noopener">Bayu S.</a></strong><span>Lead Software Engineer, PT. Sanata System</span></div>
+            </figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <div class="quote-mark">“</div>
+            <blockquote>This man have strong knowledge of these technologies like Flutter, Java for Android and Kotlin for Android. We also have a great collaboration when develop a health software system.</blockquote>
+            <figcaption>
+              <img src="assets/img/testimonials/testimonials-2.jpg" alt="Daprin">
+              <div><strong>Daprin</strong><span>ASP.NET Developer, TDS Indonesia</span></div>
+            </figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <div class="quote-mark">“</div>
+            <blockquote>I've collaborated with this person. Very able to work in a team. All projects taken are always developed to the maximum. I think this man have good skills in Mobile field especially in Flutter.</blockquote>
+            <figcaption>
+              <img src="assets/img/testimonials/testimonials-3.jpg" alt="Egan">
+              <div><strong>Egan</strong><span>PHP Developer, Freelancer</span></div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Contact ======= -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="reveal">
+            <span class="eyebrow">Contact</span>
+            <h2>Have an app idea? <em>Let's build it.</em></h2>
+            <p style="color:var(--muted);font-size:17px">If you have an idea for an app, don't hesitate to reach out. I usually reply within a day.</p>
+            <ul class="contact-list">
+              <li><i class="bx bx-envelope"></i><div><small>Email</small><a href="mailto:baras.sarudu@gmail.com">baras.sarudu@gmail.com</a></div></li>
+              <li><i class="bx bxl-whatsapp"></i><div><small>WhatsApp</small><span>Please ask via email</span></div></li>
+              <li><i class="bx bx-map"></i><div><small>Location</small><span>Badung, Bali, Indonesia</span></div></li>
             </ul>
+            <a href="mailto:baras.sarudu@gmail.com" class="btn">Send an email <i class="bx bx-right-arrow-alt"></i></a>
+          </div>
+          <div class="map reveal">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3943.742838888958!2d115.21865541514448!3d-8.7159522937384!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd2416e90085e3d%3A0x110855f898e06f89!2sMitrais!5e0!3m2!1sid!2sid!4v1662357573946!5m2!1sid!2sid" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Location map"></iframe>
           </div>
         </div>
-
-        <div class="row portfolio-container" data-aos="fade-up" data-aos-delay="100">
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-android">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-1.jpg" class="img-fluid" alt="">
-              <input type="text" hidden id="image" value="assets/img/portfolio/portfolio-1.jpg"/>
-              <input type="text" hidden id="title" value="Online Reservation"/>
-              <input type="text" hidden id="client" value="RS. Bhayangkara Denpasar"/>
-              <input type="text" hidden id="company" value="PT. Sanata System"/>
-              <input type="text" hidden id="desc" value="This project was developed by PT. Sanata System for its client RS. Bhayangkara Denpasar. This application will helps patiens to get health services."/>
-
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-1.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Rumah Sakit Bhayangkara, Denpasar"><i class="bx bx-plus"></i></a>
-                <a  onclick="testJS('title','image','client','company','desc')" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-ios">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-2.jpg" class="img-fluid" alt="">
-              <input type="text" hidden id="image2" value="assets/img/portfolio/portfolio-2.jpg"/>
-              <input type="text" hidden id="title2" value="anoMAN"/>
-              <input type="text" hidden id="client2" value="Udayana University"/>
-              <input type="text" hidden id="company2" value="PT. Sanata System"/>
-              <input type="text" hidden id="desc2" value="This project was developed by PT. Sanata System for its client Faculty of Doctor of Udayana University. This application will helps people to reporting if there any violation of covid19 health protocols."/>
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-2.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="App for reporting violation of covid19 health protocols"><i class="bx bx-plus"></i></a>
-                <a onclick="testJS('title2','image2','client2','company2','desc2')" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-android">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-3.jpg" class="img-fluid" alt="">
-              <input type="text" hidden id="image3" value="assets/img/portfolio/portfolio-3.jpg"/>
-              <input type="text" hidden id="title3" value="Online Reservation"/>
-              <input type="text" hidden id="client3" value="Dharma Kerti Hospital, Tabanan"/>
-              <input type="text" hidden id="company3" value="PT. Sanata System"/>
-              <input type="text" hidden id="desc3" value="This project was developed by PT. Sanata System for its client Dharma Kerti Hospital, Tabanan. This application will helps patiens to get health services via mobile application."/>
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-3.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Online Reservation owned by Dharma Kerti Hospital"><i class="bx bx-plus"></i></a>
-                <a onclick="testJS('title3','image3','client3','company3','desc3')" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <!-- <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-4.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-4.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 2"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div> -->
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-ios">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-5.jpg" class="img-fluid" alt="">
-              <input type="text" hidden id="image5" value="assets/img/portfolio/portfolio-5.jpg"/>
-              <input type="text" hidden id="title5" value="Doctor's Application"/>
-              <input type="text" hidden id="client5" value="RSU. Bangli, Bali"/>
-              <input type="text" hidden id="company5" value="PT. Sanata System"/>
-              <input type="text" hidden id="desc5" value="This project was developed by PT. Sanata System for its client General Hospital of Bangli, Bali. This application special developed for doctors to check their schedules, their total patiens and also check their estimation"/>
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-5.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Aplication for Doctor owned by RSU. Bangli"><i class="bx bx-plus"></i></a>
-                <a onclick="testJS('title5','image5','client5','company5','desc5')" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-android">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-6.jpg" class="img-fluid" alt="">
-              <input type="text" hidden id="image6" value="assets/img/portfolio/portfolio-6.jpg"/>
-              <input type="text" hidden id="title6" value="Online Reservation"/>
-              <input type="text" hidden id="client6" value="RSU. Bangli, Bali"/>
-              <input type="text" hidden id="company6" value="PT. Sanata System"/>
-              <input type="text" hidden id="desc6" value="This project was developed by PT. Sanata System for its client General Hospital of Bangli, Bali. This application will helps patiens to get health services via mobile application both in Android and iOS."/>
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-6.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Online Reservation owned by RSU. Bangli"><i class="bx bx-plus"></i></a>
-                <a onclick="testJS('title6','image6','client6','company6','desc6')" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-android">
-            <div class="portfolio-wrap">
-              <input type="text" hidden id="image7" value="assets/img/portfolio/portfolio-7.jpg"/>
-              <input type="text" hidden id="title7" value="Online Reservation"/>
-              <input type="text" hidden id="client7" value="RS. Bhayangkara Denpasar"/>
-              <input type="text" hidden id="company7" value="PT. Sanata System"/>
-              <input type="text" hidden id="desc7" value="This project was developed by PT. Sanata System for its client Surya Husadha, Denpasar. This application will helps patiens to get health services via android application."/>
-              <img src="assets/img/portfolio/portfolio-7.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-7.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Online Reservation owned by Surya Husadha Hospital"><i class="bx bx-plus"></i></a>
-                <a onclick="testJS('title7','image7','client7','company7','desc7')" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap">
-              <input type="text" hidden id="image8" value="assets/img/portfolio/portfolio-8.jpg"/>
-              <input type="text" hidden id="title8" value="Intaran Fashion Admin"/>
-              <input type="text" hidden id="client8" value="Intaran Fashion"/>
-              <input type="text" hidden id="company8" value="Freelance"/>
-              <input type="text" hidden id="desc8" value="This application was developed to help small business able to manage their inventory. This application was developed using Laravel 8 & MySQL."/>
-              <img src="assets/img/portfolio/portfolio-8.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-8.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Intaran Fashion Admin"><i class="bx bx-plus"></i></a>
-                <a onclick="testJS('title8','image8','client8','company8','desc8')" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-android">
-            <div class="portfolio-wrap">
-              <input type="text" hidden id="image9" value="assets/img/portfolio/portfolio-9.jpg"/>
-              <input type="text" hidden id="title9" value="PS Club Indonesia"/>
-              <input type="text" hidden id="client9" value="Prima Servis"/>
-              <input type="text" hidden id="company9" value="Freelance"/>
-              <input type="text" hidden id="desc9" value="Prima Servis is an android application that provides job vacancy especially in hospitality field. This application was built using Kotlin."/>
-              <img src="assets/img/portfolio/portfolio-9.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-9.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="PS Club Indonesia"><i class="bx bx-plus"></i></a>
-                <a onclick="testJS('title9','image9','client9','company9','desc9')" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-android">
-            <div class="portfolio-wrap">
-              <input type="text" hidden id="image10" value="assets/img/portfolio/portfolio-10.jpg"/>
-              <input type="text" hidden id="title10" value="Rekam Medis Elektronik"/>
-              <input type="text" hidden id="client10" value="Surya Husadha Hospital"/>
-              <input type="text" hidden id="company10" value="PT. Sanata System"/>
-              <input type="text" hidden id="desc10" value="Rekam Medis Elektronik is a application that resume all patiens medical result such as vital sign, CPPT, etc. This application was developed using Java for Android."/>
-              <img src="assets/img/portfolio/portfolio-10.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-10.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Rekam Medis Elektronik"><i class="bx bx-plus"></i></a>
-                <a onclick="testJS('title10','image10','client10','company10','desc10')" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-android">
-            <div class="portfolio-wrap">
-              <input type="text" hidden id="image11" value="assets/img/portfolio/portfolio-11.jpg"/>
-              <input type="text" hidden id="title11" value="Int-PRINT"/>
-              <input type="text" hidden id="client11" value="Intaran Fashion"/>
-              <input type="text" hidden id="company11" value="Freelance"/>
-              <input type="text" hidden id="desc11" value="This application was developed to help small business able to manage their inventory. This application was developed using Flutter."/>
-              <img src="assets/img/portfolio/portfolio-11.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-11.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="INT-PRINT"><i class="bx bx-plus"></i></a>
-                <a onclick="testJS('title11','image11','client11','company11','desc11')" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-android">
-            <div class="portfolio-wrap">
-              <input type="text" hidden id="image12" value="assets/img/portfolio/portfolio-12.jpg"/>
-              <input type="text" hidden id="title12" value="Math for Kids"/>
-              <input type="text" hidden id="client12" value="Student of University"/>
-              <input type="text" hidden id="company12" value="Freelance"/>
-              <input type="text" hidden id="desc12" value="This application was developed to help kids to learn math with happy. This application was developed using Java."/>
-              <img src="assets/img/portfolio/portfolio-12.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-12.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Math for Kids"><i class="bx bx-plus"></i></a>
-                <a onclick="testJS('title12','image12','client12','company12','desc12')" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <!-- <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-8.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-8.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 3"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-9.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-9.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web 3"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div> -->
-
-        </div>
-
       </div>
-    </section><!-- End Portfolio Section -->
+    </section>
 
-    <!-- ======= Services Section ======= -->
-    <section id="services" class="services">
-      <div class="container">
+  </main>
 
-        <div class="section-title">
-          <h2>Services</h2>
-          <!-- <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p> -->
-        </div>
-
-        <div class="row">
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up">
-            <div class="icon"><i class="bi bi-briefcase"></i></div>
-            <h4 class="title"><a href="">Discussing</a></h4>
-            <p class="description">Disscuss about what application that want to develop. Let's break down the major features and the sub-features of the application</p>
-          </div>
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="100">
-            <div class="icon"><i class="bi bi-card-checklist"></i></div>
-            <h4 class="title"><a href="">Timeline</a></h4>
-            <p class="description">After got the major feature, let's disscuss about how long this application will developed.</p>
-          </div>
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="200">
-            <div class="icon"><i class="bi bi-bar-chart"></i></div>
-            <h4 class="title"><a href="">Pricing</a></h4>
-            <p class="description">Provide a price to the project, and agree on how the project will continue after the first phase is complete.</p>
-          </div>
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="300">
-            <div class="icon"><i class="bi bi-binoculars"></i></div>
-            <h4 class="title"><a href="">Developing</a></h4>
-            <p class="description">Develop applications according to the features and agreements previously discussed.</p>
-          </div>
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="400">
-            <div class="icon"><i class="bi bi-brightness-high"></i></div>
-            <h4 class="title"><a href="">Testing </a></h4>
-            <p class="description">Each feature that has been completed, will be tested together to maximize the features created.</p>
-          </div>
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="500">
-            <div class="icon"><i class="bi bi-calendar4-week"></i></div>
-            <h4 class="title"><a href="">Publishing</a></h4>
-            <p class="description">After all is done, the application will be published to the market.</p>
-          </div>
-        </div>
-
-      </div>
-    </section><!-- End Services Section -->
-
-    <!-- ======= Testimonials Section ======= -->
-    <section id="testimonials" class="testimonials section-bg">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Testimonials</h2>
-          <p>The following are some comments from fellow programmers who have collaborated with me on a project.</p>
-        </div>
-
-        <div class="testimonials-slider swiper" data-aos="fade-up" data-aos-delay="100">
-          <div class="swiper-wrapper">
-
-            <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="fade-up">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Good understanding about what the requirements of the application that will be developed. Never underestimate any features even there's small feature that will be developed.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="">
-                <h3><a href="https://debayus.mahas.my.id/" target="_blank">Bayu S.</a></h3>
-                <h4>Lead Software Engineer, PT. Sanata System</h4>
-              </div>
-            </div><!-- End testimonial item -->
-
-            <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="fade-up" data-aos-delay="100">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  This man have strong knowledge of these technologies like Flutter, Java for Android and Kotlin for Android. We also have a great collaboration when develop a health software system.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">
-                <h3>Daprin</h3>
-                <h4>ASP.NET Developer, TDS Indonesia</h4>
-              </div>
-            </div><!-- End testimonial item -->
-
-            <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="fade-up" data-aos-delay="200">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  I've collaborated with this person. Very able to work in a team. All projects taken are always developed to the maximum. I think this man have good skills in Mobile field especially in Flutter.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">
-                <h3>Egan</h3>
-                <h4>PHP Developer, Freelancer</h4>
-              </div>
-            </div><!-- End testimonial item -->
-
-            <!-- <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="fade-up" data-aos-delay="300">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">
-                <h3>Matt Brandon</h3>
-                <h4>Freelancer</h4>
-              </div> -->
-            <!-- </div> -->
-            <!-- End testimonial item -->
-
-            <!-- <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="fade-up" data-aos-delay="400">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Quis quorum aliqua sint quem legam fore sunt eram irure aliqua veniam tempor noster veniam enim culpa labore duis sunt culpa nulla illum cillum fugiat legam esse veniam culpa fore nisi cillum quid.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img" alt="">
-                <h3>John Larson</h3>
-                <h4>Entrepreneur</h4>
-              </div> -->
-            <!-- </div> -->
-            <!-- End testimonial item -->
-
-          </div>
-          <div class="swiper-pagination"></div>
-        </div>
-
-      </div>
-    </section><!-- End Testimonials Section -->
-
-    <!-- ======= Contact Section ======= -->
-    <section id="contact" class="contact">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Contact</h2>
-          <p>If you have an idea to make an app, don't hesitate to contact me.</p>
-        </div>
-
-        <div class="row" data-aos="fade-in">
-
-          <div class="col-lg-5 d-flex align-items-stretch">
-            <div class="info">
-              <div class="address">
-                <i class="bi bi-geo-alt"></i>
-                <h4>Location:</h4>
-                <p>Badung, Bali, Indonesia</p>
-              </div>
-
-              <div class="email">
-                <i class="bi bi-envelope"></i>
-                <h4>Email:</h4>
-                <p>baras.sarudu@gmail.com</p>
-              </div>
-
-              <div class="phone">
-                <i class="bi bi-phone"></i>
-                <h4>Whatsapp Only:</h4>
-                <p>Please ask via email</p>
-              </div>
-
-            </div>
-
-          </div>
-
-          <div class="col-lg-7 mt-5 mt-lg-0 d-flex align-items-stretch">
-            <iframe class="php-email-form" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3943.742838888958!2d115.21865541514448!3d-8.7159522937384!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd2416e90085e3d%3A0x110855f898e06f89!2sMitrais!5e0!3m2!1sid!2sid!4v1662357573946!5m2!1sid!2sid" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-
-            <!-- <form action="forms/contact.php" method="post" role="form" class="php-email-form">
-              <div class="row">
-                <div class="form-group col-md-6">
-                  <label for="name">Your Name</label>
-                  <input type="text" name="name" class="form-control" id="name" required>
-                </div>
-                <div class="form-group col-md-6">
-                  <label for="name">Your Email</label>
-                  <input type="email" class="form-control" name="email" id="email" required>
-                </div>
-              </div>
-              <div class="form-group">
-                <label for="name">Subject</label>
-                <input type="text" class="form-control" name="subject" id="subject" required>
-              </div>
-              <div class="form-group">
-                <label for="name">Message</label>
-                <textarea class="form-control" name="message" rows="10" required></textarea>
-              </div>
-              <div class="my-3">
-                <div class="loading">Loading</div>
-                <div class="error-message"></div>
-                <div class="sent-message">Your message has been sent. Thank you!</div>
-              </div>
-              <div class="text-center"><button type="submit">Send Message</button></div>
-            </form> -->
-
-            <!-- container for Contact-->
-		
-						
-						
-          </div>
-
-        </div>
-
-      </div>
-    </section><!-- End Contact Section -->
-
-  </main><!-- End #main -->
-
-  <!-- ======= Footer ======= -->
-  <!-- <footer id="footer">
+  <footer class="footer">
     <div class="container">
-      <div class="copyright">
-        &copy; Copyright <strong><span>iPortfolio</span></strong>
-      </div>
-      <div class="credits"> -->
-        <!-- All the links in the footer should remain intact. -->
-        <!-- You can delete the links only if you purchased the pro version. -->
-        <!-- Licensing information: https://bootstrapmade.com/license/ -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/ -->
-        <!-- Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
-      </div>
-    </div> -->
-  <!--</footer> End  Footer -->
+      <span>© <span id="year">2026</span> Putu Guna. Built with care in Bali.</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
 
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/typed.js/typed.min.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-
-  <!-- Template Main JS File -->
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/projects.js"></script>
+  <script src="assets/js/site.js"></script>
   <script>
-    function testJS(titleId, imageId, clientId, companyId, descId) {
-      var title = document.getElementById(titleId).value
-      var image = document.getElementById(imageId).value
-      var client = document.getElementById(clientId).value
-      var company = document.getElementById(companyId).value
-      var desc = document.getElementById(descId).value
-      url = 'portfolio-details.html'
-      localStorage.setItem("title",title)
-      localStorage.setItem("image",image)
-      localStorage.setItem("client",client)
-      localStorage.setItem("company",company)
-      localStorage.setItem("desc",desc)
-      document.location.href = url
-}
+    (function () {
+      var grid = document.getElementById("projectGrid");
+
+      function card(p) {
+        var tech = p.tech ? '<span class="tag alt">' + p.tech + '</span>' : '';
+        return '<a class="project" href="portfolio-details.html?p=' + p.id + '">' +
+          '<div class="project-thumb"><img src="' + p.image + '" alt="' + p.title + '" loading="lazy"></div>' +
+          '<div class="project-meta">' +
+            '<div class="tags"><span class="tag">' + CATEGORY_LABEL[p.category] + '</span>' + tech + '</div>' +
+            '<h3>' + p.title + '</h3><p>' + p.client + '</p>' +
+          '</div></a>';
+      }
+
+      function render(filter) {
+        grid.innerHTML = PROJECTS
+          .filter(function (p) { return filter === "all" || p.category === filter; })
+          .map(card).join("");
+      }
+
+      document.querySelectorAll(".filters button").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          document.querySelectorAll(".filters button").forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          render(btn.dataset.filter);
+        });
+      });
+
+      render("all");
+    })();
   </script>
-
 </body>
-
 </html>
